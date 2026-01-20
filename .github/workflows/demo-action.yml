@@ -1,0 +1,19 @@
+name: Demo GitHub Action
+
+on:
+  workflow_dispatch:
+  push:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: 23f3002112@ds.study.iitm.ac.in
+        run: echo "Hello, world!"
+
+      - name: Show current date
+        run: date
